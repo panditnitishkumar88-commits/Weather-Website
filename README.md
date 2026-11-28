@@ -1,57 +1,48 @@
-# 🌤️ Weather Website
+🌦️ Weather Website
 
-A responsive weather website built using **HTML, CSS and JavaScript** with **WeatherAPI integration**.
+📌 About
 
-## 🚀 Features
+A simple and responsive Weather Website that displays real-time weather information using a Weather API.
 
-- 🔍 Search weather by city name
-- 📍 Get weather using current location
-- 🌡️ Display current temperature
-- 💧 Display humidity
-- 💨 Display wind speed
-- 🌡️ Display feels-like temperature
-- ☀️ Display UV index
-- 🌤️ Display weather condition and icon
-- ⌨️ Search using the Enter key
-- 📱 Responsive design for mobile and desktop
+🚀 Live Demo
 
-## 🛠️ Technologies Used
+"Click Here to View Live Demo" (PASTE_YOUR_LIVE_DEMO_LINK_HERE)
 
-- **HTML5**
-- **CSS3**
-- **JavaScript**
-- **DOM Manipulation**
-- **Fetch API**
-- **Async/Await**
-- **Geolocation API**
-- **WeatherAPI**
+✨ Features
 
-## 📚 JavaScript Concepts Used
+- Search weather by city name.
+- Displays real-time weather information.
+- Shows temperature and weather conditions.
+- Displays humidity and wind speed.
+- Simple and user-friendly interface.
+- Responsive design.
 
-- **DOM Manipulation**
-- **Event Handling**
-- **Keyboard Events**
-- **Functions**
-- **Template Literals**
-- **Object Destructuring**
-- **Fetch API**
-- **Async/Await**
-- **JSON Data Handling**
-- **Geolocation API**
+🛠️ Technologies Used
 
-## ⚙️ How It Works
+- HTML
+- CSS
+- JavaScript
+- Weather API
 
-1. The website requests the user's location.
-2. Latitude and longitude are used to fetch weather data.
-3. WeatherAPI returns the weather information in JSON format.
-4. JavaScript extracts the required data from the API response.
-5. DOM manipulation is used to display the weather information.
-6. Users can also search for weather by entering a city name.
+📸 Project Preview
 
-## 🎯 Project Purpose
+Weather information is displayed dynamically based on the searched city.
 
-This project was created to practice **JavaScript, DOM manipulation, API integration, asynchronous JavaScript, event handling, and responsive web design**.
+⚙️ How to Run
 
-## 👨‍💻 Author
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open "index.html" in your browser.
+4. Search for a city to check its weather.
 
-**Nitish Kumar**
+👨‍💻 Author
+
+Nitish Kumar
+
+📚 What I Learned
+
+- Working with APIs.
+- Fetching data using JavaScript.
+- DOM Manipulation.
+- Handling asynchronous operations.
+- Updating UI dynamically.
