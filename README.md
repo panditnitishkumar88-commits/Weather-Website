@@ -4,7 +4,7 @@
 A responsive Weather Website that displays real-time weather information using a Weather API.
 
 ## 🚀 Live Demo
-[Click Here to View Live Demo](YOUR_LIVE_DEMO_LINK)
+[Click Here to View Live Demo](https://panditnitishkumar88-commits.github.io/Weather-Website/)
 
 ## ✨ Features
 - Search weather by city name.
