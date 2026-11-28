@@ -1,44 +1,34 @@
-🌦️ Weather Website
+# 🌦️ Weather Website
 
-📌 About
+## 📌 About
+A responsive Weather Website that displays real-time weather information using a Weather API.
 
-A simple and responsive Weather Website that displays real-time weather information using a Weather API.
+## 🚀 Live Demo
+[Click Here to View Live Demo](YOUR_LIVE_DEMO_LINK)
 
-🚀 Live Demo
-
-"Click Here to View Live Demo" (YOUR_LIVE_DEMO_LINK)
-
-✨ Features
-
+## ✨ Features
 - Search weather by city name.
-- Displays real-time weather information.
-- Shows temperature and weather conditions.
-- Displays humidity and wind speed.
-- Simple and user-friendly interface.
-- Responsive design.
+- Real-time weather updates.
+- Temperature and weather conditions.
+- Humidity and wind speed.
+- Responsive user interface.
 
-🛠️ Technologies Used
-
+## 🛠️ Technologies Used
 - HTML
 - CSS
 - JavaScript
 - Weather API
 
-⚙️ How to Run
-
-1. Clone or download this repository.
+## ⚙️ How to Run
+1. Clone this repository.
 2. Open the project folder.
-3. Open "index.html" in your browser.
-4. Search for any city to check its weather.
+3. Open index.html in your browser.
 
-📚 What I Learned
+## 📚 What I Learned
+- JavaScript API Integration
+- Fetch API
+- DOM Manipulation
+- Async/Await
 
-- Working with APIs.
-- Fetching data using JavaScript.
-- DOM Manipulation.
-- Asynchronous JavaScript.
-- Dynamic UI Updates.
-
-👨‍💻 Author
-
+## 👨‍💻 Author
 Nitish Kumar
